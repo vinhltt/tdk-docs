@@ -17,13 +17,15 @@ generated_from: docs/guides/README.md
 3. **Want a workflow?** → [Scenarios](#scenarios) below
 4. **Setting up Claude Code?** → [Setup Claude Code](https://github.com/vinhltt/tdk/blob/main/.specify/docs/setup/claude-code/README%2Emd?plain=1)
 
+![TDK lifecycle workflow](/tdk-docs/assets/diagrams/tdk-lifecycle-share-graph-v4.svg)
+
 ## Guides
 
 | Guide | Description |
 |-------|-------------|
 | [Command Reference](command-reference/) | Full cheat sheet + command details for all `/tdk-*` skills |
 | [Document Flow](document-flow/) | Artifact lifecycle — what each command produces and consumes |
-| [Evolution Comparison](evolution-comparison/) | CommonDragon vs speckit-original vs speckit-tdk-jp |
+| [Evolution Comparison](evolution-comparison/) | TDK vs speckit-original vs speckit-tdk-jp |
 
 ## Setup Docs
 
