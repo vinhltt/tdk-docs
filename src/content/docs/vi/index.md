@@ -1,7 +1,7 @@
 ---
 title: Tài liệu TDK
 description: Hướng dẫn và kịch bản sử dụng TiHon Development Kit.
-generated_from: docs/guides/README.md
+generated_from: docs/en/index.md
 ---
 
 # Tài liệu TDK

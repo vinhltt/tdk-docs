@@ -15,7 +15,7 @@ npm run site:generate
 npm run preview
 ```
 
-`sync:guides` reads source files from the sibling TDK checkout at `../tdk/.specify/docs/guides` and writes the generated English mirror to `src/content/docs/`. The generated files are committed so build and deploy do not require the sibling TDK checkout.
+`sync:guides` reads source files from the sibling TDK checkout at `../tdk/.specify/docs/en` and writes the generated English mirror to `src/content/docs/`. The generated files are committed so build and deploy do not require the sibling TDK checkout.
 
 `check:guides` compares the committed mirror with the source checkout. It is a manual drift check, not a deploy blocker.
 
@@ -26,8 +26,8 @@ Add Vietnamese translations by creating a matching file under `src/content/docs/
 Examples:
 
 ```text
-src/content/docs/command-reference.md
-src/content/docs/vi/command-reference.md
+src/content/docs/tdk-skills-guide.md
+src/content/docs/vi/tdk-skills-guide.md
 
 src/content/docs/scenarios/01-full-feature-development.md
 src/content/docs/vi/scenarios/01-full-feature-development.md
